@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Even and Odd Numbers</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f2f2f2;
+            padding: 30px;
+        }
+
+        .container {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        button {
+            padding: 8px;
+            margin: 5px;
+            border: none;
+            color: white;
+            cursor: pointer;
+        }
+
+        .add {
+            background: blue;
+        }
+
+        .even {
+            background: green;
+        }
+
+        .odd {
+            background: orange;
+        }
+
+        .clear {
+            background: red;
+        }
+
+        .box {
+            padding: 15px;
+            margin-top: 10px;
+            border: 1px solid gray;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>4. Even and Odd Number Filter</h2>
+
+    <input type="number" id="number" placeholder="Enter a number">
+
+    <button class="add" onclick="addNumber()">Add Number</button>
+    <button class="even" onclick="showEven()">Show Even</button>
+    <button class="odd" onclick="showOdd()">Show Odd</button>
+    <button class="clear" onclick="clearAll()">Clear</button>
+
+    <div class="box">
+        <h3>Original Array</h3>
+        <p id="original"></p>
+    </div>
+
+    <div class="box">
+        <h3>Even Numbers</h3>
+        <p id="evenResult"></p>
+    </div>
+
+    <div class="box">
+        <h3>Odd Numbers</h3>
+        <p id="oddResult"></p>
+    </div>
+</div>
+
+<script src="arrayQ4js.js"></script>
+</body>
+</html>

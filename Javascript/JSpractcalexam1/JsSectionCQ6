@@ -1,0 +1,58 @@
+const prompt = require("prompt-sync")();
+let str = prompt("Enter a sentence:");
+
+let characters = 0;
+let vowels = 0;
+let consonants = 0;
+let spaces = 0;
+
+let reverse = "";
+
+let word = "";
+let longest = "";
+
+for (let i = 0; i < str.length; i++) {
+
+    let ch = str[i];
+
+    if (ch == ' ') {
+        spaces++;
+
+        if (word.length > longest.length) {
+            longest = word;
+        }
+
+        word = "";
+    }
+    else {
+        characters++;
+        word = word + ch;
+
+        if (ch >= 'A' && ch <= 'Z') {
+            ch = String.fromCharCode(ch.charCodeAt(0) + 32);
+        }
+
+        if (ch == 'a' || ch == 'e' || ch == 'i' ||
+            ch == 'o' || ch == 'u') {
+            vowels++;
+        }
+        else if (ch >= 'a' && ch <= 'z') {
+            consonants++;
+        }
+    }
+}
+
+if (word.length > longest.length) {
+    longest = word;
+}
+
+for (let i = str.length - 1; i >= 0; i--) {
+    reverse = reverse + str[i];
+}
+
+console.log("Characters:", characters);
+console.log("Vowels:", vowels);
+console.log("Consonants:", consonants);
+console.log("Spaces:", spaces);
+console.log("Reverse Sentence:", reverse);
+console.log("Longest Word:", longest);

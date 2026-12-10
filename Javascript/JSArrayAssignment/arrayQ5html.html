@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sort Names</title>
+
+    <style>
+        body {
+            font-family: Arial;
+        }
+
+        .container {
+            width: 90%;
+            margin: 30px auto;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            background-color: #f9f9f9;
+        }
+
+        input {
+            padding: 7px;
+        }
+
+        button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 8px 12px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: blue;
+        }
+
+        #list {
+            background-color: white;
+            padding: 15px;
+            margin-top: 15px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h3>5. Sort Names Alphabetically</h3>
+
+        <input type="text" id="name" placeholder="Enter a name">
+
+        <button onclick="addName()">Add Name</button>
+        <button onclick="sortNames()">Sort</button>
+        <button onclick="resetNames()">Reset</button>
+
+        <div id="list"></div>
+
+    </div>
+
+    <script src="arrayQ5js.js"></script>
+
+</body>
+</html>
