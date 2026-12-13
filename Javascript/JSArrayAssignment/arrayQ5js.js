@@ -1,4 +1,3 @@
-
 let names = ["Gaurav", "Aditya", "Bapu", "Pawan", "Pralhad"];
 
 function displayNames() {

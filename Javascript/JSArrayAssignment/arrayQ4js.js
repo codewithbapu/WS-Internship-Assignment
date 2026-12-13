@@ -1,4 +1,3 @@
-
 let numbers = [];
 
 function addNumber() {
